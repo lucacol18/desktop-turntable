@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop Turntable, a record player behind your desktop icons</title>
+<meta name="description" content="A 3D record player that runs as your desktop background and puts on whatever you play in the Spotify app. Free, no login.">
+<meta property="og:title" content="A record player behind your desktop icons">
+<meta property="og:description" content="Desktop Turntable puts on whatever you play in the Spotify app. Free, no login.">
+<link rel="canonical" href="https://lucacol18.github.io/desktop-turntable/">
+<meta property="og:url" content="https://lucacol18.github.io/desktop-turntable/">
+<meta property="og:image" content="https://lucacol18.github.io/desktop-turntable/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a140c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="wordmark" href="index.html" aria-label="Desktop Turntable, home">Desktop Turntable</a>
+    <nav aria-label="Main"><a href="#records">Records</a><a href="#window">Window</a><a href="#questions">Questions</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h">
+  <div class="room">
+    <img id="room-back" class="room-img" src="img/hero-night.webp" width="2560" height="1840" alt="" hidden>
+    <img id="room" class="room-img" src="img/hero-night.webp" width="2560" height="1840" fetchpriority="high" alt="The app's scene at night: a record player on a walnut table, its album cover against the wall, a lit lamp, a stack of records and a window with a plant and a small clock.">
+  </div>
+  <div class="wrap hero-text">
+    <h1 id="h">A record player behind your desktop icons</h1>
+    <p class="lead">It puts on whatever you play in the Spotify app.</p>
+    <p class="actions"><a class="btn" href="#download" id="get">Download free</a></p>
+  </div>
+  <div class="wrap clockbar">
+    <p id="now">Outside the window it is as light or dark as it is where you are.</p>
+    <fieldset id="times" class="times" hidden>
+      <legend class="sr">Time of day in the picture</legend>
+      <label><input type="radio" name="t" value="morning"><span>Morning</span></label>
+      <label><input type="radio" name="t" value="afternoon"><span>Afternoon</span></label>
+      <label><input type="radio" name="t" value="dusk"><span>Dusk</span></label>
+      <label><input type="radio" name="t" value="night" checked><span>Night</span></label>
+    </fieldset>
+  </div>
+</section>
+
+<section class="change" aria-labelledby="change-h">
+  <div class="wrap change-in">
+    <div class="change-text">
+      <h2 id="change-h">New album, new record</h2>
+      <p>Skip to another album and the arm lifts. The record goes back into its sleeve, the sleeve goes on the pile, and the next one comes out.</p>
+      <p>The pile keeps your last twenty.</p>
+    </div>
+    <figure class="film">
+      <video id="film" src="img/change.mp4" poster="img/change.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="The record player swaps a clear orange record for a marbled green one."></video>
+      <button type="button" id="film-btn" class="film-btn" hidden>Play</button>
+    </figure>
+  </div>
+</section>
+
+<section class="records" id="records" aria-labelledby="records-h" data-rec="1">
+  <div class="wrap records-in">
+    <div class="records-text">
+      <h2 id="records-h">Records in their real colors</h2>
+      <p>More than 134,000 albums that came out on colored vinyl are listed inside the app. Play one and you get a color it was really released in. Everything else is black.</p>
+      <fieldset id="crate" class="crate">
+        <legend class="sr">Choose a record</legend>
+        <label><input type="radio" name="r" value="0"><span><b>Evening Light</b> clear orange</span></label>
+        <label><input type="radio" name="r" value="1" checked><span><b>Tides</b> green marble</span></label>
+        <label><input type="radio" name="r" value="2"><span><b>Rain on Tuesday</b> smoky blue</span></label>
+        <label><input type="radio" name="r" value="3"><span><b>Dune Path</b> sand splatter</span></label>
+        <label><input type="radio" name="r" value="4"><span><b>Night Bus</b> half and half</span></label>
+        <label><input type="radio" name="r" value="5"><span><b>Back Garden</b> moss green</span></label>
+        <label><input type="radio" name="r" value="6"><span><b>Heartbeat</b> red</span></label>
+        <label><input type="radio" name="r" value="7"><span><b>First Ice</b> white</span></label>
+        <label><input type="radio" name="r" value="black"><span><b>Not on the list</b> black</span></label>
+      </fieldset>
+    </div>
+    <div class="platter"><img id="rec" src="img/rec-1.webp" width="1600" height="1280" loading="lazy" alt="The album Tides on green marbled vinyl"></div>
+  </div>
+</section>
+
+<section class="window" id="window" aria-labelledby="window-h">
+  <div class="wrap window-in">
+    <div class="window-text">
+      <h2 id="window-h">The window keeps your time</h2>
+      <p>Sunrise, dusk and stars come from your computer’s own clock and time zone. The tree outside follows the season.</p>
+      <p>The weather is yours to choose: dry, rain, snow, or let the app make it up as it goes. It is not a forecast.</p>
+    </div>
+    <figure class="pane pane-a"><img src="img/win-snow.webp" width="1620" height="1152" loading="lazy" alt="Snow falling outside the window on a winter afternoon"><figcaption>A January afternoon, snow on</figcaption></figure>
+    <figure class="pane pane-b"><img src="img/win-spring.webp" width="1000" height="620" loading="lazy" alt="Blue sky and a green branch outside the window"><figcaption>April, late morning</figcaption></figure>
+    <figure class="pane pane-c"><img src="img/win-rain.webp" width="1000" height="620" loading="lazy" alt="Raindrops on the window, with an orange autumn branch behind the glass"><figcaption>October, heavy rain on</figcaption></figure>
+  </div>
+</section>
+
+<section class="needle" aria-labelledby="needle-h">
+  <img src="img/needle.webp" width="1920" height="1200" loading="lazy" alt="Close view of the needle in the groove of a clear orange record">
+  <div class="wrap needle-text">
+    <h2 id="needle-h">Move in closer</h2>
+    <p>The small icon in your menu bar switches between the room, the record and the needle. It also dims the lamp, hides the clock and adds vinyl crackle.</p>
+  </div>
+</section>
+
+<section class="download" id="download" aria-labelledby="download-h">
+  <div class="wrap">
+    <h2 id="download-h">Free, and no account</h2>
+    <p class="download-note">No ads and no tracking either. <a href="privacy.html">See what the app does with your data</a>.</p>
+    <div class="systems">
+      <div class="system" data-os="mac">
+        <h3>macOS</h3>
+        <p>macOS Ventura (13) or later, with the Spotify desktop app</p>
+        <p class="soon">macOS version coming soon</p>
+        
+      </div>
+      <div class="system" data-os="windows">
+        <h3>Windows</h3>
+        <p>For 64-bit Windows with the Spotify desktop app</p>
+        <p class="soon">Windows version coming soon</p>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="questions" id="questions" aria-labelledby="questions-h">
+  <div class="wrap questions-in">
+    <h2 id="questions-h">Good to know</h2>
+    <div class="qa">
+      <details open><summary>Does it work when I play on my phone?</summary><p>Not always. Desktop Turntable reads the Spotify app on the same computer. If that app doesn’t know what your phone or speaker is playing, neither does the record player.</p></details>
+      <details><summary>What does it send over the internet?</summary><p>On a Mac it loads the album cover from the address the Spotify app gives. On Windows it sends nothing. There are no analytics and no account. <a href="privacy.html">Read the privacy statement</a>.</p></details>
+      <details><summary>Does it play music itself?</summary><p>No. The sound comes from Spotify. Desktop Turntable only shows it, and can add a little crackle if you switch that on.</p></details>
+      <details><summary>Is it heavy on my computer?</summary><p>It draws a 3D room the whole time, so it does use the graphics chip. It draws 30 frames a second, or 60 if you choose that, and slows down when the music is paused.</p></details>
+      <details><summary>Which screen does it use?</summary><p>Your second screen if you have one. You can pick another in the menu.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="wordmark">Desktop Turntable</p>
+    <nav aria-label="Footer"><a href="index.html#download">Download</a><a href="privacy.html">Privacy</a><a href="credits.html">Credits and trademarks</a></nav>
+    <p class="small foot-legal">Desktop Turntable is an independent app. It is not made, sponsored or endorsed by Spotify. Spotify is a trademark of Spotify AB. Every album, artist and cover shown on this site is invented.</p>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
